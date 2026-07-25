@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clicker — Mini Arcade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="../index.html" class="back-link">← Volver al arcade</a>
+
+  <h1>🍪 Clicker</h1>
+  <p class="counter"><span id="count">0</span> galletas</p>
+  <p class="rate" id="rateText"></p>
+
+  <button id="cookie" class="cookie">🍪</button>
+
+  <div class="shop">
+    <button class="upgrade" id="buyClick">
+      <strong>+1 por click</strong>
+      <span id="clickCost">Costo: 10</span>
+    </button>
+    <button class="upgrade" id="buyAuto">
+      <strong>Auto-clicker (+1/seg)</strong>
+      <span id="autoCost">Costo: 50</span>
+    </button>
+  </div>
+
+  <button id="reset" class="reset-btn">Reiniciar</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

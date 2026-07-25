@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simon Dice — Mini Arcade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="../index.html" class="back-link">← Volver al arcade</a>
+
+  <h1>🎵 Simon Dice</h1>
+  <p class="score">Ronda: <span id="round">0</span> · Mejor: <span id="best">0</span></p>
+
+  <div class="simon-board">
+    <div class="pad" data-color="green" id="green"></div>
+    <div class="pad" data-color="red" id="red"></div>
+    <div class="pad" data-color="yellow" id="yellow"></div>
+    <div class="pad" data-color="blue" id="blue"></div>
+    <div class="center">
+      <button id="startBtn" class="btn">Empezar</button>
+    </div>
+  </div>
+
+  <p class="hint" id="hint">Presioná "Empezar" y repetí la secuencia.</p>
+
+  <script src="script.js"></script>
+</body>
+</html>

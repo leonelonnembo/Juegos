@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #1e1e2f;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+.back-link {
+  align-self: flex-start;
+  color: #b8b8d1;
+  text-decoration: none;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.back-link:hover {
+  color: white;
+}
+
+h1 {
+  margin-bottom: 0.5rem;
+}
+
+.counter {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.rate {
+  color: #b8b8d1;
+  margin-bottom: 2rem;
+  min-height: 1.2rem;
+}
+
+.cookie {
+  font-size: 6rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.1s;
+  margin-bottom: 2rem;
+}
+
+.cookie:active {
+  transform: scale(0.9);
+}
+
+.shop {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.upgrade {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: white;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 180px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.upgrade:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-3px);
+}
+
+.upgrade:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.upgrade span {
+  font-size: 0.85rem;
+  color: #b8b8d1;
+}
+
+.reset-btn {
+  background: none;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #b8b8d1;
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.reset-btn:hover {
+  color: white;
+  border-color: white;
+}
